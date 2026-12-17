@@ -65,7 +65,7 @@ collections:
   # 3. HORAIRES HABITUELS (General Schedules Data)
   # -------------------------------------------------------------
   - name: "schedules_config"
-    label: "⏰ Horaires Réguliers"
+    label: "⏰ Horaires & Messes"
     files:
       - file: "src/data/schedules.json"
         label: "Configuration des Horaires & Contact"

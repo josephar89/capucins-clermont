@@ -68,8 +68,8 @@ Un espace d'administration visuel et en français est disponible à l'adresse :
 5. Cliquez sur le bouton bleu **« Publier »** en haut à droite.
 6. Le site est mis à jour automatiquement en moins d'une minute !
 
-### Comment modifier les horaires réguliers ?
-1. Dans `/admin`, cliquez sur **« ⏰ Horaires Réguliers »**.
+### Comment modifier les horaires et messes ?
+1. Dans `/admin`, cliquez sur **« ⏰ Horaires & Messes »**.
 2. Modifiez directement les textes des horaires (messes, adoration, confessions).
 3. Cliquez sur **« Enregistrer »**.
 
