@@ -7,10 +7,22 @@ import MapSection from '../components/MapSection.astro';
 import { getCollection } from 'astro:content';
 
 const allEvents = await getCollection('events');
-// Sort events by date ascending
-const upcomingEvents = allEvents
-  .sort((a, b) => new Date(a.data.date).getTime() - new Date(b.data.date).getTime())
-  .slice(0, 3);
+const todayStr = new Date().toISOString().slice(0, 10);
+
+// Upcoming events (today or later): featured first, then soonest first
+const upcomingOnly = allEvents
+  .filter((e) => e.data.date >= todayStr)
+  .sort((a, b) => {
+    if (a.data.featured !== b.data.featured) return a.data.featured ? -1 : 1;
+    return a.data.date.localeCompare(b.data.date);
+  });
+
+// Fallback to most recent past events if fewer than 3 upcoming events exist
+const pastRecent = allEvents
+  .filter((e) => e.data.date < todayStr)
+  .sort((a, b) => b.data.date.localeCompare(a.data.date));
+
+const upcomingEvents = [...upcomingOnly, ...pastRecent].slice(0, 3);
 
 const allPosts = await getCollection('posts');
 // Sort posts by date descending
