@@ -57,7 +57,7 @@ Un espace d'administration visuel et en français est disponible à l'adresse :
 
 ### Comment publier un événement (avec photo/affiche) ?
 1. Rendez-vous sur `/admin` et connectez-vous.
-2. Cliquez sur **« 📅 Événements & Fêtes »** dans la barre latérale gauche.
+2. Cliquez sur **« 📅 Événements »** dans la barre latérale gauche.
 3. Cliquez sur **« Nouvel élément »**.
 4. Renseignez :
    * Le **Titre** (ex: *Messe de la nuit de Noël*, *Rencontre Padre Pio*).

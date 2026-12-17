@@ -20,7 +20,7 @@ collections:
   # 1. ÉVÉNEMENTS (Events & Agenda)
   # -------------------------------------------------------------
   - name: "events"
-    label: "📅 Événements & Fêtes"
+    label: "📅 Événements"
     label_singular: "Événement"
     folder: "src/content/events"
     create: true
