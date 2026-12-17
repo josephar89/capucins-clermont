@@ -41,7 +41,7 @@ collections:
   # 2. ACTUALITÉS & CHRONIQUES (News & Life of the Friary)
   # -------------------------------------------------------------
   - name: "posts"
-    label: "📰 Actualités & Chroniques"
+    label: "📰 Actualités"
     label_singular: "Article"
     folder: "src/content/posts"
     create: true
